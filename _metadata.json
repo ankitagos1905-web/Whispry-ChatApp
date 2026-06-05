@@ -1,0 +1,94 @@
+{
+  "hash": "91191ba2",
+  "configHash": "2b2c374f",
+  "lockfileHash": "dfe42982",
+  "browserHash": "e8500e82",
+  "optimized": {
+    "@chakra-ui/icons": {
+      "src": "../../@chakra-ui/icons/dist/esm/index.mjs",
+      "file": "@chakra-ui_icons.js",
+      "fileHash": "f9318bbf",
+      "needsInterop": false
+    },
+    "@chakra-ui/react": {
+      "src": "../../@chakra-ui/react/dist/esm/index.mjs",
+      "file": "@chakra-ui_react.js",
+      "fileHash": "fcc4af56",
+      "needsInterop": false
+    },
+    "axios": {
+      "src": "../../axios/index.js",
+      "file": "axios.js",
+      "fileHash": "ea6362fb",
+      "needsInterop": false
+    },
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "cd48a905",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "6030c81c",
+      "needsInterop": true
+    },
+    "react-icons/fa": {
+      "src": "../../react-icons/fa/index.mjs",
+      "file": "react-icons_fa.js",
+      "fileHash": "0d61adbf",
+      "needsInterop": false
+    },
+    "react-icons/io5": {
+      "src": "../../react-icons/io5/index.mjs",
+      "file": "react-icons_io5.js",
+      "fileHash": "8d750015",
+      "needsInterop": false
+    },
+    "react-router-dom": {
+      "src": "../../react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "c3865d3b",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "c0ea269d",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "73acba05",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "ec5ce9e9",
+      "needsInterop": true
+    },
+    "socket.io-client": {
+      "src": "../../socket.io-client/build/esm/index.js",
+      "file": "socket__io-client.js",
+      "fileHash": "01056a6a",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-D6g4UhsZ": {
+      "file": "chunk-D6g4UhsZ.js",
+      "isDynamicEntry": false
+    },
+    "esm-5VdC2TN4": {
+      "file": "esm-5VdC2TN4.js",
+      "isDynamicEntry": false
+    },
+    "iconBase-DKZPmXBI": {
+      "file": "iconBase-DKZPmXBI.js",
+      "isDynamicEntry": false
+    }
+  }
+}

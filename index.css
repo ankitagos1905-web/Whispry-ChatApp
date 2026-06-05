@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.app {
+    min-height: 100vh;
+    display: flex;
+    background: linear-gradient(to right, #ece9e6, #ffffff);
+}
+
+
+.messages {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 10px;
+    overflow-y: auto;
+
+    /* Firefox */
+    scrollbar-width: none;
+}
+
+/* Chrome, Edge, Safari */
+.messages::-webkit-scrollbar {
+    display: none;
+}
+
+.hide-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.hide-scroll {
+    scrollbar-width: none;
+}
+
+textarea::-webkit-scrollbar {
+    width: 0px;
+    background: transparent;
+}
